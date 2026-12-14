@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+/*
+ * SCENTORA design tokens — luxury editorial (PRD.md §2.2).
+ *
+ * Contrast notes (WCAG 2.1, measured):
+ *  - charcoal/espresso on ivory: 16.9:1 / 15.5:1 — body and headings.
+ *  - gold-dark #7A5A18 on ivory: 5.9:1 — use for SMALL gold text (eyebrows).
+ *  - taupe-deep #6F6257 on ivory: 5.5:1 — use for small secondary text.
+ *  - gold #C9A55C on espresso/burgundy: 7.2:1 / 5.5:1 — accents on dark bands.
+ *  - taupe #7A6C60 on ivory: 4.7:1 — passes AA for normal-size text after
+ *    the V5 contrast fix (was #8B7E72 at 3.7:1, used by two 10-11px labels);
+ *    gold-mid #B08D45 (2.9:1) stays large-text/decorative only.
+ */
+@theme {
+  --color-ivory: #faf6f0;
+  --color-cream: #f2ebe0;
+  --color-burgundy: #5b1a2e;
+  --color-espresso: #2a1a12;
+  --color-charcoal: #1a1410;
+  --color-gold: #c9a55c;
+  --color-gold-dark: #7a5a18;
+  --color-gold-mid: #b08d45;
+  --color-taupe: #7a6c60;
+  --color-taupe-deep: #6f6257;
+
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --shadow-card: 0 1px 2px rgb(42 26 18 / 0.04), 0 12px 32px -16px rgb(42 26 18 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(42 26 18 / 0.05), 0 24px 48px -20px rgb(42 26 18 / 0.28);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: var(--color-burgundy);
+  color: var(--color-ivory);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold-dark);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+/* Animated underline shared by header/footer navigation links. */
+@layer components {
+  .link-underline {
+    position: relative;
+  }
+  .link-underline::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    height: 1px;
+    width: 100%;
+    background-color: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.35s var(--ease-luxe);
+  }
+  .link-underline:hover::after,
+  .link-underline:focus-visible::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+
+  /*
+   * Ultra-subtle film grain for hero sections — a static SVG turbulence
+   * tile, multiplied over the ivory ground at low opacity. Purely
+   * textural: adds tactility without any runtime cost.
+   */
+  .bg-grain {
+    position: relative;
+  }
+  .bg-grain::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.045;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    background-size: 180px 180px;
+  }
+}
+
+/* Kill non-essential motion for users who ask for it (NFR-A11Y-004). */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

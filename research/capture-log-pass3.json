@@ -1,0 +1,62 @@
+[
+  {
+    "id": "lelabo",
+    "viewport": "desktop",
+    "pass": 3,
+    "dismissed": [
+      "doc/iframe: Reject",
+      "doc/iframe: Enter Site"
+    ],
+    "chars": 10893,
+    "capture": "OK"
+  },
+  {
+    "id": "lelabo",
+    "viewport": "mobile",
+    "pass": 3,
+    "dismissed": [
+      "doc/iframe: Reject",
+      "doc/iframe: Enter Site"
+    ],
+    "chars": 10920,
+    "capture": "OK"
+  },
+  {
+    "id": "maisonlouismarie",
+    "viewport": "desktop",
+    "pass": 3,
+    "dismissed": [
+      "doc/iframe: Preferences",
+      "doc/iframe: Save preferences"
+    ],
+    "chars": 7708,
+    "capture": "OK"
+  },
+  {
+    "id": "maisonlouismarie",
+    "viewport": "mobile",
+    "pass": 3,
+    "dismissed": [
+      "doc/iframe: Preferences",
+      "doc/iframe: Save preferences"
+    ],
+    "chars": 7467,
+    "capture": "OK"
+  },
+  {
+    "id": "diptyque",
+    "viewport": "desktop",
+    "pass": 3,
+    "dismissed": [],
+    "chars": 9599,
+    "capture": "OK"
+  },
+  {
+    "id": "diptyque",
+    "viewport": "mobile",
+    "pass": 3,
+    "dismissed": [],
+    "chars": 5971,
+    "capture": "OK"
+  }
+]

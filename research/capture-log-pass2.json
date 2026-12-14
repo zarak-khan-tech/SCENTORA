@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lelabo",
+    "url": "https://www.lelabofragrances.com/eau-de-parfum.html",
+    "viewport": "1440x900",
+    "file": "lelabo-desktop.png",
+    "pass": 2,
+    "httpStatus": 200,
+    "dismissed": [],
+    "title": "EAU DE PARFUM | Le Labo Fragrances",
+    "bodyTextChars": 1112,
+    "capture": "OK"
+  },
+  {
+    "id": "lelabo",
+    "url": "https://www.lelabofragrances.com/eau-de-parfum.html",
+    "viewport": "390x844",
+    "file": "lelabo-mobile.png",
+    "pass": 2,
+    "httpStatus": 200,
+    "dismissed": [],
+    "title": "EAU DE PARFUM | Le Labo Fragrances",
+    "bodyTextChars": 684,
+    "capture": "OK"
+  },
+  {
+    "id": "maisonlouismarie",
+    "url": "https://maisonlouismarie.com/collections/perfumes",
+    "viewport": "1440x900",
+    "file": "maisonlouismarie-desktop.png",
+    "pass": 2,
+    "httpStatus": 200,
+    "dismissed": [],
+    "title": "Luxury Perfumes & Eau de Parfums | Maison Louis Marie – Maison Louis Marie® Official Site - Fragrances",
+    "bodyTextChars": 7656,
+    "capture": "OK"
+  },
+  {
+    "id": "maisonlouismarie",
+    "url": "https://maisonlouismarie.com/collections/perfumes",
+    "viewport": "390x844",
+    "file": "maisonlouismarie-mobile.png",
+    "pass": 2,
+    "httpStatus": 200,
+    "dismissed": [],
+    "title": "Luxury Perfumes & Eau de Parfums | Maison Louis Marie – Maison Louis Marie® Official Site - Fragrances",
+    "bodyTextChars": 7415,
+    "capture": "OK"
+  },
+  {
+    "id": "diptyque",
+    "url": "https://diptyqueparis.com/en-eu",
+    "viewport": "1440x900",
+    "file": "diptyque-desktop.png",
+    "pass": 2,
+    "httpStatus": 200,
+    "dismissed": [],
+    "title": "Diptyque Paris | Official Website",
+    "bodyTextChars": 9599,
+    "capture": "OK"
+  },
+  {
+    "id": "diptyque",
+    "url": "https://diptyqueparis.com/en-eu",
+    "viewport": "390x844",
+    "file": "diptyque-mobile.png",
+    "pass": 2,
+    "httpStatus": 200,
+    "dismissed": [],
+    "title": "Diptyque Paris | Official Website",
+    "bodyTextChars": 5971,
+    "capture": "OK"
+  }
+]
